@@ -10,6 +10,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-artleboss2.github.io-4ade80?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=white)](https://artleboss2.github.io)
 [![Email](https://img.shields.io/badge/Email-agodart.ca%40gmail.com-4ade80?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=white)](mailto:agodart.ca@gmail.com)
+<br>
 [![GitHub](https://img.shields.io/badge/GitHub-Artleboss2-4ade80?style=flat-square&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/Artleboss2?tab=repositories)
 [![Age and city](https://img.shields.io/badge/16%20years%20old-Montr%C3%A9al%2C%20Canada-4ade80?style=flat-square&labelColor=0d1117&logo=googlemaps&logoColor=white)](#about-arthur-godart)
 
