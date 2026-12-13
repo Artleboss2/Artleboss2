@@ -3,16 +3,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.png">
-  <img src="assets/banner-light.png" width="820" alt="Arthur Godart — 16 years old, Montréal, Canada">
+  <img src="assets/banner-light.png" width="620" alt="Arthur Godart — 16 years old, Montréal, Canada">
 </picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=4ADE80&center=true&vCenter=true&width=620&lines=16-year-old+developer+in+Montr%C3%A9al%2C+Canada;Game+engines+in+C%2B%2B;Desktop+tools+in+Rust+and+C%23;Everything+written+from+scratch" alt="Arthur Godart: 16-year-old developer in Montréal, Canada. Game engines in C++, desktop tools in Rust and C#.">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-artleboss2.github.io-4ade80?style=for-the-badge&logo=githubpages&logoColor=0d1117)](https://artleboss2.github.io)
-[![Email](https://img.shields.io/badge/Email-agodart.ca%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agodart.ca@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Artleboss2-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Artleboss2?tab=repositories)
-<img src="https://img.shields.io/badge/Montr%C3%A9al-Canada-38bdf8?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Montréal, Canada">
-<img src="https://img.shields.io/badge/Age-16-a78bfa?style=for-the-badge" alt="Arthur Godart is 16 years old">
+[![Portfolio](https://img.shields.io/badge/Portfolio-artleboss2.github.io-4ade80?style=flat-square&labelColor=0d1117&logo=googlechrome&logoColor=white)](https://artleboss2.github.io)
+[![Email](https://img.shields.io/badge/Email-agodart.ca%40gmail.com-4ade80?style=flat-square&labelColor=0d1117&logo=gmail&logoColor=white)](mailto:agodart.ca@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Artleboss2-4ade80?style=flat-square&labelColor=0d1117&logo=github&logoColor=white)](https://github.com/Artleboss2?tab=repositories)
+[![Age and city](https://img.shields.io/badge/16%20years%20old-Montr%C3%A9al%2C%20Canada-4ade80?style=flat-square&labelColor=0d1117&logo=googlemaps&logoColor=white)](#about-arthur-godart)
 
 </div>
 
@@ -36,10 +35,9 @@ My test bench is an 8 GB ThinkPad X250 with old graphics drivers. If a project c
 
 <div align="center">
 
-<a href="https://github.com/Artleboss2/ApexCore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=ApexCore&theme=github_dark&hide_border=true" width="390" alt="ApexCore — C++20 game engine and software renderer by Arthur Godart"></a>
-<a href="https://github.com/Artleboss2/Glyphi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=Glyphi&theme=github_dark&hide_border=true" width="390" alt="Glyphi — local-first AI coding usage dashboard by Arthur Godart"></a>
-<a href="https://github.com/Artleboss2/Veyra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=Veyra&theme=github_dark&hide_border=true" width="390" alt="Veyra — lightweight Android emulator for Windows by Arthur Godart"></a>
-<a href="https://github.com/Artleboss2/unslop-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=unslop-cli&theme=github_dark&hide_border=true" width="390" alt="Unslop — prompt compiler in Rust by Arthur Godart"></a>
+| <a href="https://github.com/Artleboss2/ApexCore"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=ApexCore&theme=github_dark&hide_border=true" width="320" alt="ApexCore — C++20 game engine and software renderer by Arthur Godart"></a> | <a href="https://github.com/Artleboss2/Glyphi"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=Glyphi&theme=github_dark&hide_border=true" width="320" alt="Glyphi — local-first AI coding usage dashboard by Arthur Godart"></a> |
+| :--: | :--: |
+| <a href="https://github.com/Artleboss2/Veyra"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=Veyra&theme=github_dark&hide_border=true" width="320" alt="Veyra — lightweight Android emulator for Windows by Arthur Godart"></a> | <a href="https://github.com/Artleboss2/unslop-cli"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Artleboss2&repo=unslop-cli&theme=github_dark&hide_border=true" width="320" alt="Unslop — prompt compiler in Rust by Arthur Godart"></a> |
 
 </div>
 
@@ -114,7 +112,7 @@ Measure      memory profiling · frame timing · binary size · SHA-256 verifica
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Artleboss2&theme=github_dark" width="720" alt="GitHub profile summary of Arthur Godart (Artleboss2)">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Artleboss2&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&rank_icon=github" height="165" alt="GitHub statistics for Arthur Godart (Artleboss2)">
+<img src="https://github-readme-stats.vercel.app/api?username=Artleboss2&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" height="165" alt="GitHub statistics for Arthur Godart (Artleboss2)">
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Artleboss2&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="165" alt="Most used languages by Arthur Godart (Artleboss2)">
 
 </div>
